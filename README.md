@@ -107,9 +107,9 @@ Each CUDA thread processes one pixel independently.
 
 **Formula used:**
 ```
-\[
+
 Gray = 0.299R + 0.587G + 0.114B
-\]
+
 ```
 **Thread mapping:**
 
@@ -146,19 +146,13 @@ The performance comparison was performed using a high-resolution image.
 ### Speedup
 
 The speedup is calculated using:
+```
+Speedup = CPU Time / GPU Time
 
-\[
-Speedup = \frac{CPU\ Time}{GPU\ Time}
-\]
+Speedup = 490.343 / 336.212
 
-\[
-Speedup = \frac{490.343}{336.212}
-\]
-
-\[
 Speedup = 1.46x
-\]
-
+```
 The experiment shows that GPU acceleration provides better performance for large workloads because thousands of CUDA threads can process pixels in parallel.
 
 ---
