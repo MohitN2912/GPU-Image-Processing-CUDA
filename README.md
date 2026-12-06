@@ -106,11 +106,11 @@ The grayscale conversion operation converts RGB images into grayscale images.
 Each CUDA thread processes one pixel independently.
 
 **Formula used:**
-
+```
 \[
 Gray = 0.299R + 0.587G + 0.114B
 \]
-
+```
 **Thread mapping:**
 
 - One CUDA thread handles one image pixel
@@ -146,7 +146,7 @@ The performance comparison was performed using a high-resolution image.
 ### Speedup
 
 The speedup is calculated using:
-
+```
 \[
 Speedup = \frac{CPU\ Time}{GPU\ Time}
 \]
@@ -158,7 +158,7 @@ Speedup = \frac{490.343}{336.212}
 \[
 Speedup = 1.46x
 \]
-
+```
 The experiment shows that GPU acceleration provides better performance for large workloads because thousands of CUDA threads can process pixels in parallel.
 
 ---
